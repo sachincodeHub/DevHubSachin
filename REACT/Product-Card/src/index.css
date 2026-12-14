@@ -1,0 +1,93 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing:border-box;
+}
+
+html,body{
+    height:100%;
+    width:100%;
+   
+}
+.btn{
+  color: red;
+}
+img{
+  height: 140px;
+  width: 100%; 
+  object-fit: cover;
+  border-radius: 3px;
+
+  
+}
+
+.card{
+  margin: 34px;
+ height: 320px;
+ width: 300px;
+ border-radius: 8px;
+background-color: aliceblue;
+display: flex;
+align-items: center;
+gap: 6px;
+flex-direction: column;
+align-items: center;
+padding: 14px;
+box-shadow: 1px 8px 15px rgb(84, 78, 70);
+}
+.Addtocart{
+  padding: 8px 88px;
+  font-family: sans-serif;
+  color: white;
+  background-color:rgb(90, 210, 210);
+  align-items: center;
+  font-weight: 700;
+  border-style: none;
+  border-radius: 6px;
+}
+.descrition{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  
+}
+p{
+  line-height: 17px;
+  font-family: sans-serif;
+  color: rgb(111, 106, 99);
+  font-size: 14px;
+}
+h3{
+  color: black;
+  font-family: sans-serif;
+  padding: 3px;
+}
+.btn{
+  display: flex;
+  flex-direction: row;
+  gap: 7px;
+  margin-top: 5px;
+
+}
+.yellow{
+  background-color: rgb(243, 243, 165);
+  border-style: none;
+  padding: 3px 8px;
+  border-radius: 4px;
+  text-align: center;
+}
+.sky-blue{
+  background-color: rgb(181, 235, 235);
+  border-style: none;
+  padding:3px 8px;
+  border-radius: 4px;
+  text-align: center;
+}
+/* product collection css */
+.container{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  background-color: rgb(219, 209, 209);
+}
